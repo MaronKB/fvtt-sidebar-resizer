@@ -31,3 +31,7 @@
 .overflowed .chat-log {
     width: 100%;
 }
+
+.sidebar-popout {
+    --sidebar-width: 300px;
+}
